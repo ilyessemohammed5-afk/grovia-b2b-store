@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GROVIA — Plateforme B2B · Salle de bain & Plomberie</title>
+  <meta name="description" content="GROVIA B2B — Catalogue professionnel de douchettes, colonnes de douche, accessoires et plomberie. Prix de gros, devis instantané, espace client & interne.">
+  <script
+    src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4.3.0/dist/index.global.js"
+    integrity="sha384-nWTzRTCY/9V4Bo352ehygr1c4cnst4XN6lMR3fipakEQrhVpc0hEM5Dii3Amz0sT"
+    crossorigin="anonymous"
+  ></script>
+  <style type="text/tailwindcss">
+    @custom-variant dark (&:where(.dark, .dark *));
+  </style>
+  <script>
+    document.documentElement.classList.toggle('dark',
+      window.matchMedia('(prefers-color-scheme: dark)').matches);
+  </script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body class="min-h-dvh antialiased bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100">
+
+  <!-- ===== HEADER ===== -->
+  <header id="app-header" class="sticky top-0 z-40"></header>
+
+  <!-- ===== MAIN APP MOUNT ===== -->
+  <main id="app" class="min-h-[60vh]"></main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="app-footer"></footer>
+
+  <!-- ===== Overlays ===== -->
+  <div id="modal-root"></div>
+  <div id="toast-root" class="fixed z-[100] bottom-5 right-5 flex flex-col gap-2 items-end pointer-events-none"></div>
+
+  <script src="config.js"></script>
+  <script src="backend.js"></script>
+  <script src="data.js"></script>
+  <script src="store.js"></script>
+  <script src="ui.js"></script>
+  <script src="admin.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
